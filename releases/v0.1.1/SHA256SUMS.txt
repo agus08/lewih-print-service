@@ -1,0 +1,2 @@
+8890d1f6abd407d9a63c0a7d4374a33110266e1d351c4520147ff28b27de870f  lewih-print-service-android-v0.1.1.apk
+7b7838f8b4d482720867f566bf2c32c9ad3414aee90801dc3308308eccbe259e  lewih-printer-daemon-windows-v0.1.1.exe
